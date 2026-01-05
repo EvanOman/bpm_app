@@ -23,9 +23,25 @@ uv sync
 uv run pytest test_bpm_detector.py -v
 ```
 
+### Linting with Ruff
+```bash
+uv run ruff check .
+```
+
+### Formatting with Ruff
+```bash
+uv run ruff format .
+```
+
+### Type Checking with Ty
+```bash
+uv run ty check .
+```
+
 ### Python Environment
 - Requires Python >=3.13
 - Dependencies: streamlit, librosa, numpy, soundfile, scipy, pytest
+- Dev tools: ruff (linting/formatting), ty (type checking)
 - Always use `uv` for package management and for running things (uv run...)
 
 ## Architecture
